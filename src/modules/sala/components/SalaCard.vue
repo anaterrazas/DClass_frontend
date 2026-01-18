@@ -95,12 +95,14 @@ function formatDate(date?: string | Date) {
   flex-direction: column;
   justify-content: space-between;
   height: 100%;
+  background-color: #333;
+  color: white;
 }
 
 .sala-title {
   font-size: 1.2rem;
   font-weight: bold;
-  color: #2c3e50;
+  color: white;
   display: flex;
   align-items: center;
   gap: 0.5rem;

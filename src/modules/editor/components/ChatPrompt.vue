@@ -192,11 +192,13 @@ async function onSend() {
   gap: 6px;
   background: #1f1f1f;
   color: #e6e6e6;
-  border-radius: 28px;
-  padding: 8px 10px;
-  border: 1px solid #2b2b2b;
+  border: 1px solid #ccc;
   width: 100%;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  margin-left: 12px;
   max-width: 720px;
+  border-radius: 6px;
 }
 
 .chatbar.disabled {

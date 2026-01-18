@@ -27,7 +27,7 @@ defineProps({
   margin-bottom: 0.5rem;
   font-weight: 500;
   font-size: 0.95rem;
-  color: #111827;
+  color: white;
 }
 
 /* Input base */

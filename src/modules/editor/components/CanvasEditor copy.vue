@@ -295,13 +295,16 @@ onMounted(() => {
   display: grid;
   grid-template-rows: auto auto;
   gap: 10px;
+    color: white;
+  background-color: #333;
 }
 
 .canvas-wrap {
   width: 100%;
   height: 70vh;
   border: 1px solid #ddd;
-  background: #fff;
+  color: white;
+  background-color: #333;
   border-radius: 6px;
 }
 
@@ -310,6 +313,8 @@ onMounted(() => {
   height: 100%;
   display: block;
   touch-action: none;
+    color: white;
+  background-color: #333;
 }
 
 .chatbar-wrap {

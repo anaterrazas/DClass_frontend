@@ -211,6 +211,7 @@ label {
 input, select {
   width: 100%;
   padding: 6px 8px;
+   background-color: #e4e7fb;
 }
 
 .actions {
@@ -223,25 +224,30 @@ input, select {
 button {
   padding: 6px 10px;
   border: 1px solid #ddd;
-  background: #fff;
+  color: white;
+  background-color: #333;
   border-radius: 6px;
   cursor: pointer;
 }
 
-button.secondary { background: #f6f6f6; }
-button.danger { background: #fff3f3; border-color: #f6caca; }
-button.small { font-size: 12px; padding: 4px 8px; }
+button.secondary {   color: white;
+  background-color: #333; }
+button.danger {   color: white;
+  background-color: #333; border-color: #f6caca; }
+button.small { font-size: 12px; padding: 4px 8px;   color: white;
+  background-color: #333; }
 button.icon {
   width: 28px; height: 28px; padding: 0;
   display: flex; align-items: center; justify-content: center;
 }
 
-.section { margin-top: 14px; }
+.section { margin-top: 14px; color: white; }
 .section-header {
   display: flex; align-items: center; justify-content: space-between;
   margin-bottom: 6px;
+  color: white;
 }
-.section h4 { margin: 0; font-size: 14px; font-weight: 600; }
+.section h4 { margin: 0; font-size: 14px; font-weight: 600; color: white; }
 
 /* Atributos: Vis | Nombre | Tipo | Acciones */
 .grid-attrs {
@@ -249,6 +255,7 @@ button.icon {
   grid-template-columns: 70px 1fr 1fr auto;
   gap: 6px 8px;
   align-items: center;
+   color: white; 
 }
 
 /* Métodos (igual que tenías) */
@@ -257,10 +264,11 @@ button.icon {
   grid-template-columns: 1fr 1fr auto;
   gap: 6px 8px;
   align-items: center;
+   color: white; 
 }
 
 .grid-nt-head {
-  font-size: 12px; color: #666; font-weight: 600;
+  font-size: 12px;  font-weight: 600; color: white; 
 }
 
 .row-actions {

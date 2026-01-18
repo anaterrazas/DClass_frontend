@@ -26,7 +26,8 @@ defineEmits(['close'])
   z-index: 5000; /* o 9999 si hace falta */
 }
 .modal-content {
-  background: #fff;
+  background: #333;
+  color: white;
   padding: 2rem;
   border-radius: 12px;
   max-width: 500px;

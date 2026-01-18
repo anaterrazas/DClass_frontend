@@ -58,7 +58,8 @@ const items = [
 
 <style scoped>
 .sidebar {
-  background-color: #fff;
+  color: white;
+  background-color: #333;
   width: 250px;
   min-height: 100vh;
   padding: 1rem 0.5rem;
@@ -105,7 +106,7 @@ const items = [
   display: flex;
   align-items: center;
   padding: 0.8rem 1rem;
-  color: #333;
+  color: white;
   gap: 1rem;
   text-decoration: none;
   border-radius: 6px;
@@ -113,7 +114,7 @@ const items = [
 }
 
 .menu-item:hover {
-  background-color: #f0f0f0;
+  background-color: grey;
 }
 
 .active .menu-item {

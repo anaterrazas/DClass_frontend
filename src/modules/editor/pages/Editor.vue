@@ -1,10 +1,8 @@
 <template>
   <div class="layout">
-    <aside class="left">
-      <Palette />
-    </aside>
     <main class="center">
       <CanvasEditor />
+      <PaletteH />
     </main>
     <aside class="right">
       <PropertiesPanel />
@@ -13,16 +11,20 @@
 </template>
 
 <script setup lang="ts">
-import Palette from '@/modules/editor/components/Palette.vue'
+
 import CanvasEditor from '@/modules/editor/components/CanvasEditor.vue'
 import PropertiesPanel from '@/modules/editor/components/PropertiesPanel.vue'
+import PaletteH from '@/modules/editor/components/PaletteH.vue'
+
 </script>
 
 <style scoped>
 .layout {
   display: grid;
-  grid-template-columns: 220px 1fr 320px;
+  grid-template-columns: 1fr 0fr 0px;
   gap: 12px;
+  color: white;
+  background-color: #333;
 }
 
 .left,
@@ -30,7 +32,8 @@ import PropertiesPanel from '@/modules/editor/components/PropertiesPanel.vue'
   border: 1px solid #eee;
   border-radius: 6px;
   padding: 8px;
-  background: #fff;
+  color: white;
+  background-color: #333;
 }
 
 .center {

@@ -8,7 +8,7 @@
     <!-- Logo -->
     <div class="logo">
       <i class="fa-brands fa-uncharted hide-on-mobile"></i>
-      <span class="logo-text">APEX</span>
+      <span class="logo-text">DClass</span>
     </div>
 
     <!-- Acciones a la derecha -->
@@ -80,7 +80,8 @@ onUnmounted(() => {
   justify-content: space-between;
   height: 60px;
   padding: 0 1rem;
-  background-color: #fff;
+  color: white;
+  background-color: #333;
   border-bottom: 1px solid #e0e0e0;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
@@ -89,7 +90,7 @@ onUnmounted(() => {
   background: none;
   border: none;
   font-size: 1.5rem;
-  color: #333;
+  color: white;
   cursor: pointer;
 }
 
@@ -99,7 +100,7 @@ onUnmounted(() => {
   gap: 0.4rem;
   font-weight: 600;
   font-size: 1.1rem;
-  color: #083344;
+  color: white;
 }
 
 .actions {
@@ -126,7 +127,7 @@ onUnmounted(() => {
   height: 36px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid #ccc;
+  border: 2px solid grey;
 }
 
 /* Dropdown oculto por defecto */
@@ -134,7 +135,8 @@ onUnmounted(() => {
   position: absolute;
   top: 48px;
   right: 0;
-  background-color: white;
+  color: white;
+  background-color: #333;
   border: 1px solid #ddd;
   border-radius: 6px;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
@@ -173,7 +175,7 @@ onUnmounted(() => {
 }
 
 .dropdown li:hover {
-  background-color: #f2f2f2;
+  background-color: grey;
 }
 
 .hide-on-mobile {

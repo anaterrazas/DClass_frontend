@@ -60,3 +60,9 @@ watch(() => props.modelValue, () => {
 })
 watch(() => props.error, (e) => { if (e) showError.value = true })
 </script>
+
+<style scoped>
+  input {
+    background-color: #e4e7fb;
+  }
+</style>

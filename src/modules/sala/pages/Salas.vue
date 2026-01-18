@@ -206,12 +206,16 @@ async function copyToClipboard(text: string) {
   font-weight: 700;
   margin-bottom: 1.5rem;
   text-align: center;
+    color: white;
+  background-color: #333;
 }
 
 .sala-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 1rem;
+  color: white;
+  background-color: #333;
 }
 
 /* Botones del modal de confirmación */

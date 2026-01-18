@@ -32,6 +32,8 @@ function getIconClass(color: string) {
   margin-right: 0.6rem;
   font-size: 1.1rem;
   vertical-align: middle;
+  color: white;
+  background-color: #333;
 }
  
 .snackbar-container {

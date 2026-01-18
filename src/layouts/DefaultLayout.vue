@@ -49,6 +49,8 @@ const toggleSidebar = () => {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  color: white;
+  background-color: #333;
 }
 
 .layout-body {
@@ -62,7 +64,8 @@ const toggleSidebar = () => {
   overflow-y: auto;
   position: relative;
   z-index: 0;
-  background-color: #f9fafb;
+  background-color: #333;
+  color: white;
 }
 
 /* Si BasePage ya aplica padding, puedes eliminarlo aquí */
