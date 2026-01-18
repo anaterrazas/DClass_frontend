@@ -33,5 +33,6 @@ textarea {
   font-size: 1rem;
   resize: vertical;
   min-height: 80px;
+  background-color: #e4e7fb;
 }
 </style>
