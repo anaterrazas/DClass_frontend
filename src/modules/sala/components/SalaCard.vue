@@ -17,7 +17,7 @@
 
         <!-- Estado (opcional) -->
         <p v-if="typeof sala.is_active !== 'undefined'">
-          <i class="fas fa-toggle-on icon"></i> <strong>Estado:</strong>
+          <i class="fas fa-toggle-on icon"></i> <strong>Estado: </strong>
           <span :class="sala.is_active ? 'estado-activo' : 'estado-inactivo'">
             {{ sala.is_active ? 'Activa' : 'Inactiva' }}
           </span>

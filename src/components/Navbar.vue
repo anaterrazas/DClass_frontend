@@ -7,30 +7,17 @@
 
     <!-- Logo -->
     <div class="logo">
-      <i class="fa-brands fa-uncharted hide-on-mobile"></i>
+      <i class="fa fa-code hide-on-mobile"></i>
       <span class="logo-text">DClass</span>
     </div>
 
     <!-- Acciones a la derecha -->
     <div class="actions">
-      <!-- Íconos ocultos en móvil -->
-      <button class="icon-btn hide-on-mobile" title="Mensajes">
-        <i class="fas fa-comment-dots"></i>
-      </button>
-      <button class="icon-btn hide-on-mobile" title="Ayuda">
-        <i class="fas fa-question-circle"></i>
-      </button>
-      <button class="icon-btn hide-on-mobile" title="Notificaciones">
-        <i class="fas fa-bell"></i>
-      </button>
-
       <!-- Avatar y dropdown -->
       <div class="avatar-wrapper" @click="toggleMenu">
         <img class="avatar" src="https://i.pravatar.cc/40" alt="Usuario" title="Perfil" />
         <div :class="['dropdown', { 'dropdown-visible': menuOpen }]" @click.stop>
           <ul>
-            <li><i class="fas fa-user"></i> Perfil</li>
-            <li><i class="fas fa-cog"></i> Configuración</li>
             <li @click="handleLogout"><i class="fas fa-sign-out-alt"></i> Cerrar sesión</li>
           </ul>
         </div>
@@ -172,6 +159,7 @@ onUnmounted(() => {
   gap: 0.5rem;
   cursor: pointer;
   transition: background 0.2s;
+  width: 180px;
 }
 
 .dropdown li:hover {

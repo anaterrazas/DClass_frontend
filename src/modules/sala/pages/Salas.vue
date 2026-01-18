@@ -2,7 +2,7 @@
   <BasePage>
     <BaseButton variant="primary" icon="fas fa-plus" icon-position="left" text="Agregar" @click="openCreate" />
 
-    <h2 class="page-title">Mis Salas</h2>
+    <h2 class="page-title">Mis salas</h2>
 
     <div v-if="salaStore.loading" class="text-center text-gray-500">Cargando salas...</div>
     <div v-else-if="salaStore.salas.length === 0" class="text-center text-gray-400">

@@ -2,13 +2,13 @@
   <div class="palette">
    
     <aside class="left">
-       <h3>Insertar</h3>
+      <h3>Insertar</h3>
 
-    <button :class="{ active: tool === 'add-class' }" @click="setTool('add-class')">
-      Tabla
-    </button>
+      <button :class="{ active: tool === 'add-class' }" @click="setTool('add-class')">
+        Tabla
+      </button>
       <button :class="{ active: tool === 'add-link' || tool === 'add-assoc-class' }" @click="setTool('add-link')">
-        Relación
+          Relación
       </button>
 
       <select v-if="tool === 'add-link' || tool === 'add-assoc-class'" :value="selectValue"
@@ -29,10 +29,10 @@
 
     <aside class="center">
       <h3>Exportar</h3>
-      <button @click="dumpJson">Exportar JSON (console)</button>
+      <button @click="dumpJson">JSON (console)</button>
 
       <button :disabled="loading" @click="onExport">
-        {{ loading ? 'Generando…' : 'Exportar Spring Boot' }}
+        {{ loading ? 'Generando…' : 'Spring Boot' }}
       </button>
       <input ref="fileInput" type="file" accept="image/*" class="hidden" @change="onFilePicked" />
     </aside>
@@ -131,6 +131,10 @@ button.secondary {
   background-color: #333;
 }
 
+h3 {
+  margin-bottom: 5px;
+}
+
 .hint {
   font-size: 13px;
   color: white;
@@ -142,8 +146,7 @@ button.secondary {
 }
 
 .style-chooser {
-  height: 30px;
-  width: 120px;
+  height: 33px;
   border-radius: 6px;
   border-color: white;
    color: white;
@@ -153,13 +156,12 @@ button.secondary {
 
 .palette {
   display: grid;
-  grid-template-columns: 4fr 5fr 0px;
+  grid-template-columns: 4fr 4fr 0px;
   color: white;
   background-color: #333;
 }
 
-.left,
-.right {
+.left {
   border: 1px solid #eee;
   border-radius: 6px;
   padding: 8px;

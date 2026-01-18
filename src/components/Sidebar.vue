@@ -47,12 +47,8 @@ const route = useRoute()
 const currentRoute = computed(() => route.path)
 
 const items = [
-  { text: 'Salas', icon: 'fa fa-box', route: '/salas' },
-  { text: 'Salas Compartidas', icon: 'fa fa-bullhorn', route: '/salas-compartidas' },
-  /*   { text: 'Ventas', icon: 'fa fa-chart-line', route: '/ventas' },
-    { text: 'Cartera', icon: 'fa fa-wallet', route: '/cartera' },
-    { text: 'Informes', icon: 'fa fa-chart-pie', route: '/informes' },
-    { text: 'Herramientas', icon: 'fa fa-wrench', route: '/herramientas' }, */
+  { text: 'Salas', icon: 'fa fa-home', route: '/salas' },
+  { text: 'Salas compartidas', icon: 'fas fa-share-alt', route: '/salas-compartidas' },
 ]
 </script>
 

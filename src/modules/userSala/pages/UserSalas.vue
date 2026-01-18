@@ -1,6 +1,6 @@
 <template>
   <BasePage>
-    <h2 class="page-title">Mis Salas Compartidas</h2>
+    <h2 class="page-title">Salas compartidas</h2>
 
     <div v-if="userSalaStore.loading" class="text-center text-gray-500">Cargando salas...</div>
     <div v-else-if="userSalaStore.salas.length === 0" class="text-center text-gray-400">

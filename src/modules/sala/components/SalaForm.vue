@@ -1,6 +1,6 @@
 <template>
   <form @submit.prevent="onSubmit" class="form">
-    <BaseInput v-model="titulo" id="titulo" label="Título" placeholder="Ej: Sala de Reuniones" :error="errors.titulo"
+    <BaseInput v-model="titulo" id="titulo" label="Título" placeholder="Ej: Sala de reuniones" :error="errors.titulo"
       type="text" required />
 
     <BaseInput v-model="descripcion" id="descripcion" label="Descripción" placeholder="Breve descripción"
