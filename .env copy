@@ -1,0 +1,8 @@
+VITE_API_BASE_URL=http://localhost:3000/api
+VITE_SOCKET_URL=http://localhost:3000
+VITE_GENERATOR_API_BASE_URL=https://generador-springboot-1-2.onrender.com
+
+
+//PARA CREAR LA IMAGEN nuevamente
+docker build --build-arg VITE_API_BASE_URL=/api --build-arg VITE_SOCKET_URL=/ --build-arg VITE_GENERATOR_API_BASE_URL=https://generador-springboot-1-2.onrender.com -t mael456/sw1-examen-1-frontend:1.0 .
+docker push mael456/sw1-examen-1-frontend:1.0
