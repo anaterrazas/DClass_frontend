@@ -134,12 +134,13 @@ export const useEditorStore = defineStore('editor', {
 
         const current = this.engine.toExportJSONv2()
         const updated = await sendPrompt(prompt, current) // <-- ya es v2
-
+        console.log("Luego de imprimir")
+        console.log(updated)
         this.engine.fromExportJSONv2(updated, {
           replace: opts?.replace ?? true,
           autosize: true,
         })
-
+        console.log("Actualizar")
         // 🔊 Reemplazo global en todas las sesiones conectadas
         try { this.broadcastReplace?.() } catch (e) { console.warn('broadcastReplace error', e) }
 

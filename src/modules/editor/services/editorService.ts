@@ -4,7 +4,8 @@ import client from '@/core/http/client'
 export async function downloadZipGenerador(payload: unknown) {
   const base = import.meta.env.VITE_GENERATOR_API_BASE_URL
 
-  const res = await fetch(`${base}/api/codegen/flat`, {
+  // Se pasa 'base' directamente sin concatenar '/api/codegen/flat'
+  const res = await fetch(base, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
@@ -87,8 +88,9 @@ function extractJson(s: string) {
 
 
 export async function sendPrompt(prompt: string, diagrama: object) {
-
+  console.log(prompt)
   const { data } = await client.post('/ia/texto', { "diagrama": diagrama, "promptext": prompt })
   console.log(data.data)
   return data.data
 }
+
